@@ -103,6 +103,6 @@ Total Investment: $2320
 
 ## Author
 
-**Aarthi Theivaraj**
+**Aarthitheivaraj**
 
 CodeAlpha Python Programming Internship
